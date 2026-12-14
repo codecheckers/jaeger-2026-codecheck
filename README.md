@@ -86,10 +86,13 @@ authors' analysis or regenerate the model summary files.
 
 ## Licensing
 
-No license file is currently included in this repository. Check the OSF
-record and contact the relevant rights holders for permissions to reuse the
-authors' materials; the absence of a license here is not a grant of reuse
-rights.
+The content of this repository is licensed under the
+[Creative Commons Attribution 4.0 International License](LICENSE)
+(CC BY 4.0).
+
+This license does not cover the authors' analysis code, data, and supplemental
+materials, which are not included in this repository. Check the OSF record and
+contact the relevant rights holders for permissions to reuse them.
 
 See the [CODECHECK community workflow guide](https://codecheck.org.uk/guide/community-workflow-author)
 for the recommended documentation and repository contents.
